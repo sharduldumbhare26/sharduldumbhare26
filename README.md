@@ -1,16 +1,24 @@
-## Hi there 👋
+Hi, I'm Shardul 👋
 
-<!--
-**sharduldumbhare26/sharduldumbhare26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student | AI & ML
 
-Here are some ideas to get you started:
+I'm an engineering student interested in Artificial Intelligence, Machine Learning and software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring new technologies, solving problems and building practical projects. Currently, I'm focusing on strengthening my programming fundamentals and developing my knowledge of AI and ML.
+
+🚀 About Me
+
+- 🎓 CSE student specializing in Artificial Intelligence & Machine Learning.
+- 🐍 Interested in Python and Data Science.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 💻 Interested in software and web development.
+- 🏆 Participated in multiple college-level hackathons.
+- 🌱 Always learning and improving my technical skills.
+
+🛠️ Technical Interests
+
+- Programming: Python, C, SQL
+- Data Science: NumPy, Pandas, Matplotlib
+- Web Development: HTML, CSS, JavaScript
+- Databases: MySQL, PostgreSQL
+- Tools: Git, GitHub, VS Code, Jupyter Notebook
